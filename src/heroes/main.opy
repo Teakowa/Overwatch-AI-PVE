@@ -57,3 +57,4 @@
 #!include "mercy/rules.opy"
 #!include "vendetta/rules.opy"
 #!include "doctrine/rules.opy"
+#!include "hudson/rules.opy"

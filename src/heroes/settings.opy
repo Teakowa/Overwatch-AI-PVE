@@ -48,3 +48,4 @@
 #!include "widowmaker/settings.opy"
 #!include "winston/settings.opy"
 #!include "doctrine/settings.opy"
+#!include "hudson/settings.opy"

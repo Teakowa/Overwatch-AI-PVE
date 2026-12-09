@@ -56,6 +56,7 @@ subroutine heroInitLifeweaver
 subroutine heroInitMauga
 subroutine heroInitIllari
 subroutine heroInitDoctrine
+subroutine heroInitHudson
 
 def heroInitDispatcher():
     @Name "[hero_init/dispatcher.opy]: heroInitDispatcher()"
@@ -222,6 +223,9 @@ def heroInitDispatcher():
             break
         case Hero.DOCTRINE:
             heroInitDoctrine()
+            break
+        case Hero.HUDSON:
+            heroInitHudson()
             break
 
 rule "[hero_init/dispatcher.opy]: initialize hero":

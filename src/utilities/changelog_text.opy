@@ -29,6 +29,7 @@
     { hero: Hero.GENJI, body: (ch_title "{0}" ch_dmg "+45%" ch_taken "-50%" "\r\n*造成击杀后恢复50HP\r\n*影 使下一次近身攻击100%暴击\r\n*闪 冷却时间降低至6秒 持续期间免疫伤害\r\n*龙刃 持续时间增加至8秒\r\n  造成伤害+{1}% 受到伤害 -10%" ch_hide).format(Hero.GENJI, Genji[1]) }, \
     { hero: Hero.HANZO, body: (ch_title "{0}" ch_dmg "+25%" "\r\n*弹道速度+35%\r\n*暴击额外伤害 +{1}\r\n*岚 冷却时间降低至7秒\r\n*音 冷却时间降低至9秒" ch_hide).format(Hero.HANZO, HanzoBuff[0]) }, \
     { hero: Hero.HAZARD, body: (ch_title "{0}" ch_dmg "+25%" ch_taken "-45%" "\r\n*尖刺护体 基于受到伤害造成额外伤害\r\n  在格挡期间获得{1}%终极技能充能和生命回复\r\n*千针雨 不再根据伤害获得能量" ch_hide).format(Hero.HAZARD, HazardBuff[1]) }, \
+    { hero: Hero.HUDSON, body: (ch_title "{0}" ch_dmg "+{1}%" "\r\n*挡雨伞 / 飞檐索 / 关灯开揍\r\n  造成击退时额外造成目标最大生命值{1}%的伤害\r\n  所有技能冷却缩减{2}%\r\n  回复自身{3}%已损失生命值" ch_hide).format(Hero.HUDSON, HudsonBuff[0], HudsonBuff[1], HudsonBuff[2]) }, \
     { hero: Hero.ILLARI, body: (ch_title "{0}" ch_dmg "+60%" ch_taken "+5%" "\r\n*能量回复速度 +25%\r\n*治疗光塔 冷却时间降低50%\r\n*桎梏灼日\r\n  基于附近友军数量造成额外最大生命值伤害" ch_hide).format(Hero.ILLARI) }, \
     { hero: Hero.JETPACK_CAT, body: (ch_title "{0}" ch_dmg "+35%" ch_taken "-40%" ch_heal "+50%" "\r\n{1} 救生索 额外减伤35%\r\n{2} 呼噜噜 清除负面状态\r\n{3} 猫猫劫 额外减伤75%\r\n  对目标造成50%最大生命值伤害\r\n*近战造成0.6秒击晕" ch_hide).format(Hero.JETPACK_CAT, abilityIconString(Hero.JETPACK_CAT, Button.ABILITY_1), abilityIconString(Hero.JETPACK_CAT, Button.ABILITY_2), abilityIconString(Hero.JETPACK_CAT, Button.ULTIMATE)) }, \
     { hero: Hero.JUNKER_QUEEN, body: (ch_title "{0}" ch_dmg "+30%" ch_taken "-40%" "\r\n*血斩 冷却时间降低至 6 秒\r\n*锯齿利刃 冷却时间降低至 4 秒" ch_hide).format(Hero.JUNKER_QUEEN) }, \

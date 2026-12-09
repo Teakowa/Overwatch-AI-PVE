@@ -50,3 +50,4 @@
 #!include "heroes/lucio/rules.opy"
 #!include "heroes/sierra/rules.opy"
 #!include "heroes/doctrine/rules.opy"
+#!include "heroes/hudson/rules.opy"
