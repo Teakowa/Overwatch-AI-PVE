@@ -130,6 +130,7 @@ export function runCommand(
     allowFailure?: boolean;
     input?: string;
     env?: NodeJS.ProcessEnv;
+    shell?: boolean;
   } = {},
 ): string {
   const result = spawnSync(command, args, {
@@ -137,6 +138,7 @@ export function runCommand(
     encoding: "utf8",
     input: options.input,
     env: options.env ? { ...process.env, ...options.env } : process.env,
+    shell: options.shell ?? false,
   });
   if (result.status !== 0 && !options.allowFailure) {
     const stderr = result.stderr?.trim();

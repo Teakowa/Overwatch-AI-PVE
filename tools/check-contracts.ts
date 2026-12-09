@@ -870,8 +870,8 @@ async function main(): Promise<void> {
   if (args.runBuild) {
     console.log("Running build gate: pnpm run build && pnpm run build:aram");
     try {
-      runCommand("pnpm", ["run", "build"]);
-      runCommand("pnpm", ["run", "build:aram"]);
+      runCommand("pnpm", ["run", "build"], { shell: process.platform === "win32" });
+      runCommand("pnpm", ["run", "build:aram"], { shell: process.platform === "win32" });
       reporter.pass("build succeeded");
     } catch {
       reporter.fail("build failed");
