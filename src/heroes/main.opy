@@ -56,3 +56,4 @@
 #!include "lucio/rules.opy"
 #!include "mercy/rules.opy"
 #!include "vendetta/rules.opy"
+#!include "doctrine/rules.opy"

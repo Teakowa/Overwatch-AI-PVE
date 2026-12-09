@@ -403,6 +403,7 @@ async function main(): Promise<void> {
       "heroes/lifeweaver/init.opy",
       "heroes/mauga/init.opy",
       "heroes/illari/init.opy",
+      "heroes/doctrine/init.opy",
       "modules/hero_init/delimiter-end.opy",
     ];
     const expectedAfter = [

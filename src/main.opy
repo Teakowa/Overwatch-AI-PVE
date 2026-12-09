@@ -101,6 +101,7 @@
 #!include "heroes/lifeweaver/init.opy"
 #!include "heroes/mauga/init.opy"
 #!include "heroes/illari/init.opy"
+#!include "heroes/doctrine/init.opy"
 #!include "modules/hero_init/delimiter-end.opy"
 
 # Debug and changelog

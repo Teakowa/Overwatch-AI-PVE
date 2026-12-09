@@ -46,3 +46,4 @@
 #!include "torbjorn/settings.aram.opy"
 #!include "widowmaker/settings.aram.opy"
 #!include "winston/settings.aram.opy"
+#!include "doctrine/settings.aram.opy"

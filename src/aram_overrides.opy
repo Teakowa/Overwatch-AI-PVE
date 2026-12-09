@@ -49,3 +49,4 @@
 #!include "heroes/anran/aram.opy"
 #!include "heroes/lucio/rules.opy"
 #!include "heroes/sierra/rules.opy"
+#!include "heroes/doctrine/rules.opy"

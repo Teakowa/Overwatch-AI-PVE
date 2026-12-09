@@ -47,3 +47,4 @@
 #!include "shion/settings.opy"
 #!include "widowmaker/settings.opy"
 #!include "winston/settings.opy"
+#!include "doctrine/settings.opy"

@@ -3,4 +3,7 @@ content = content.replace(/尖刺护体资源恢复倍率/g, "尖刺护体资源
 content = content.replace(/尖刺护体资源消耗倍率/g, "尖刺护体资源消耗");
 content = content.replace(/尖刺墙生命值倍率/g, "尖刺墙生命值");
 content = content.replace(/Charged Shot/g, "充能射击");
+// OverPy 尚无血律的中文名，zh-CN 产物里只替换英雄枚举 token
+content = content.replace(/英雄\(Doctrine\)/g, "英雄(血律)");
+content = content.replace(/^(\s*)Doctrine;$/gm, "$1血律;");
 content;
