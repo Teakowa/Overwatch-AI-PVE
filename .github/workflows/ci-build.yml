@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 jobs:
-  overpy-build:
+  wright-build:
     runs-on: ubuntu-latest
 
     steps:
@@ -29,5 +29,10 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Build with OverPy
+      - name: Setup Wright
+        uses: wrightkit/setup-wright@v1
+        with:
+          version: 0.50.1
+
+      - name: Build workshop output
         run: pnpm run build

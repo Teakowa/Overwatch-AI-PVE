@@ -59,6 +59,12 @@ jobs:
         if: steps.freshness.outputs.should_run == 'true'
         run: pnpm install --frozen-lockfile
 
+      - name: Setup Wright
+        if: steps.freshness.outputs.should_run == 'true'
+        uses: wrightkit/setup-wright@v1
+        with:
+          version: 0.50.1
+
       - name: Bump version
         if: steps.freshness.outputs.should_run == 'true'
         id: bump
