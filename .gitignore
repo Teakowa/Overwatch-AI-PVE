@@ -26,6 +26,9 @@ node_modules/
 # pnpm
 .pnpm-store
 
+# Wright session cache
+.wright/
+
 docs/参考脚本
 
 # Local planning scratch files
