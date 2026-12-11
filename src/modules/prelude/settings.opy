@@ -368,7 +368,7 @@ settings {
             "roadhog": {
                 "ability1Cooldown%": SETTINGS_TEAM1_ROADHOG_ABILITY1_COOLDOWN_PERCENT,
                 "damageReceived%": SETTINGS_TEAM1_ROADHOG_DAMAGE_RECEIVED_PERCENT,
-                "secondaryFireRechargeRate%": SETTINGS_TEAM1_ROADHOG_SECONDARY_FIRE_RECHARGE_RATE_PERCENT,
+                "ability2Cooldown%": SETTINGS_TEAM1_ROADHOG_ABILITY2_COOLDOWN_PERCENT,
                 "enableInfiniteAmmo": true,
                 "healingDealt%": SETTINGS_TEAM1_ROADHOG_HEALING_DEALT_PERCENT,
                 "movementSpeed%": SETTINGS_TEAM1_ROADHOG_MOVEMENT_SPEED_PERCENT
@@ -772,7 +772,7 @@ settings {
             "roadhog": {
                 "damageDealt%": SETTINGS_TEAM2_ROADHOG_DAMAGE_DEALT_PERCENT,
                 "damageReceived%": SETTINGS_TEAM2_ROADHOG_DAMAGE_RECEIVED_PERCENT,
-                "secondaryFireCooldown%": SETTINGS_TEAM2_ROADHOG_SECONDARY_FIRE_COOLDOWN_PERCENT,
+                "ability2Cooldown%": SETTINGS_TEAM2_ROADHOG_ABILITY2_COOLDOWN_PERCENT,
                 "ability1Cooldown%": relativeRatioPercent(REL_PLAYER_ROADHOG_ABILITY1_COOLDOWN_PERCENT, OW2_ROADHOG_HOOK_COOLDOWN_TIME)
             },
             "kiriko": {
