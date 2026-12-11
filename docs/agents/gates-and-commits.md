@@ -19,8 +19,8 @@
 - `pnpm run build:release`
 - `pnpm run build:release:all`
 - `pnpm run build:aram`
-- `pnpm run perf:scan`
-- `pnpm run perf:scan:strict`
+- `node tools/perf-loop-scan.mjs src`
+- `node tools/perf-loop-scan.mjs --strict src`
 - `pnpm run tool:bump-version`
 - `tools/check-contracts.ts`
 - `tools/check-contracts.ts --build`
@@ -65,5 +65,5 @@
 
 ### R-GATE-RUN-BUILD
 
-3. `pnpm run perf:scan`
+3. `node tools/perf-loop-scan.mjs src`
 4. `pnpm run build`

@@ -65,7 +65,7 @@
 - 依赖初始化：`pnpm install --frozen-lockfile`
 - 日常构建：`pnpm run build`
 - 发布构建：`pnpm run build:release`、`pnpm run build:aram`、`pnpm run build:release:all`
-- 性能扫描：`pnpm run perf:scan`；高风险收敛时使用 `pnpm run perf:scan:strict`
+- 性能扫描：`node tools/perf-loop-scan.mjs src`；高风险收敛时使用 `node tools/perf-loop-scan.mjs --strict src`
 - 合同检查：`tools/check-contracts.ts`、`tools/check-contracts.ts --build`；英雄 init 变更可追加 `--strict-hero-init`
 - ARAM 覆盖检查：`tools/check-aram-overrides-duplicates.ts`、`tools/check-aram-overrides-duplicates.ts --check`
 - 对应的 `pnpm run tool:check-contracts` 与 `pnpm run tool:check-aram-overrides-duplicates` wrapper 适合在 package 脚本环境中使用。
@@ -87,7 +87,7 @@
 1. 最小依赖 fixture（涉及模块边界时）
 2. `tools/hero-pipeline.ts --from-diff`（涉及英雄时）
 3. `tools/check-contracts.ts --build`
-4. `pnpm run perf:scan`
+4. `node tools/perf-loop-scan.mjs src`
 5. `pnpm run build`
 6. 依据 ARAM、发布、变量所有权或 changelog 影响追加对应检查。
 

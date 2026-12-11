@@ -38,9 +38,9 @@
 
 ### 扫描器模式（tools/perf-loop-scan.mjs）
 
-`pnpm run perf:scan` 覆盖以下检查；`perf:scan:strict` 仅对 HIGH 置信度项失败退出：
+`node tools/perf-loop-scan.mjs src` 覆盖以下检查；追加 `--strict` 后仅对 HIGH 置信度项失败退出：
 
 - `EVENT_EXPENSIVE_CONDITION`：`playerTookDamage`/`playerDealtDamage`/`playerDealtKnockback` 条件中的空间/玩家查询；廉价门控已前置时为 LOW，否则为 MEDIUM。
 - `REPEATED_QUERY`：同一规则内重复等价 producer/玩家集查询（advisory）。
 - `PERSISTENT_ACTION_LIFECYCLE`：相位门控的 Ongoing 规则启动长生命周期动作且无配对 stop/句柄（advisory）。
-- 自检：`pnpm run perf:scan:self-test`，fixture 位于 `tools/fixtures/perf/`。
+- 自检：`node tools/perf-loop-scan.mjs --self-test`，fixture 位于 `tools/fixtures/perf/`。
