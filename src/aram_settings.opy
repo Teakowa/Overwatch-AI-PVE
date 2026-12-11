@@ -232,8 +232,8 @@ settings {
             },
             "roadhog": {
                 "damageReceived%": 70,
-                # 路霸重做后呼吸器靠资源充能，OPY 设置表未收录该英雄该键，直写客户端中文名
-                "呼吸器充能速度": "150%",
+                # 路霸重做后呼吸器靠资源充能，客户端只提供技能2冷却时间这一项设置，无充能速度
+                "ability2Cooldown%": 150,
                 "enableInfiniteAmmo": true,
                 "healingDealt%": 150,
                 "movementSpeed%": 105
