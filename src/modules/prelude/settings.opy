@@ -368,8 +368,6 @@ settings {
             "roadhog": {
                 "ability1Cooldown%": SETTINGS_TEAM1_ROADHOG_ABILITY1_COOLDOWN_PERCENT,
                 "damageReceived%": SETTINGS_TEAM1_ROADHOG_DAMAGE_RECEIVED_PERCENT,
-                # 路霸重做后呼吸器靠资源充能，客户端只提供技能2冷却时间这一项设置，无充能速度
-                "ability2Cooldown%": SETTINGS_TEAM1_ROADHOG_ABILITY2_COOLDOWN_PERCENT,
                 "enableInfiniteAmmo": true,
                 "healingDealt%": SETTINGS_TEAM1_ROADHOG_HEALING_DEALT_PERCENT,
                 "movementSpeed%": SETTINGS_TEAM1_ROADHOG_MOVEMENT_SPEED_PERCENT
