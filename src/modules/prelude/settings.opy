@@ -369,7 +369,7 @@ settings {
                 "ability1Cooldown%": SETTINGS_TEAM1_ROADHOG_ABILITY1_COOLDOWN_PERCENT,
                 "damageReceived%": SETTINGS_TEAM1_ROADHOG_DAMAGE_RECEIVED_PERCENT,
                 # 路霸重做后呼吸器靠资源充能，OPY 设置表未收录该英雄该键，直写客户端中文名
-                "呼吸器充能时间": SETTINGS_TEAM1_ROADHOG_ABILITY2_RECHARGE_TIME_PERCENT,
+                "呼吸器充能速度": SETTINGS_TEAM1_ROADHOG_ABILITY2_RECHARGE_RATE_PERCENT,
                 "enableInfiniteAmmo": true,
                 "healingDealt%": SETTINGS_TEAM1_ROADHOG_HEALING_DEALT_PERCENT,
                 "movementSpeed%": SETTINGS_TEAM1_ROADHOG_MOVEMENT_SPEED_PERCENT
@@ -773,8 +773,6 @@ settings {
             "roadhog": {
                 "damageDealt%": SETTINGS_TEAM2_ROADHOG_DAMAGE_DEALT_PERCENT,
                 "damageReceived%": SETTINGS_TEAM2_ROADHOG_DAMAGE_RECEIVED_PERCENT,
-                # 路霸重做后呼吸器靠资源充能，OPY 设置表未收录该英雄该键，直写客户端中文名
-                "呼吸器充能时间": SETTINGS_TEAM2_ROADHOG_ABILITY2_RECHARGE_TIME_PERCENT,
                 "ability1Cooldown%": relativeRatioPercent(REL_PLAYER_ROADHOG_ABILITY1_COOLDOWN_PERCENT, OW2_ROADHOG_HOOK_COOLDOWN_TIME)
             },
             "kiriko": {
