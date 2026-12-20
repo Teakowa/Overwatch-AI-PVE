@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       overpy:
-        specifier: 9.7.21
-        version: 9.7.21
+        specifier: 9.7.22
+        version: 9.7.22
     devDependencies:
       '@types/node':
         specifier: ^26.6.1
@@ -313,8 +313,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  overpy@9.7.21:
-    resolution: {integrity: sha512-e7JhosIQOwybMYWK//oNYBCYSQ+dU9cJS+bNuDITxN2/H4TBZ8tXschUzTEqk5NopcKcJDA9eFIFQk12Ca/DKg==}
+  overpy@9.7.22:
+    resolution: {integrity: sha512-sh/xPg8l1GLnTmO1V0EUMIzRvCI41/epIAM3DCCiBkky5hKZ32k63a/7gqM+0WYziUX79l5yJXxKr1RIVLbOxA==}
     hasBin: true
 
   tsx@4.23.15:
@@ -506,7 +506,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  overpy@9.7.21: {}
+  overpy@9.7.22: {}
 
   tsx@4.23.15:
     dependencies:
